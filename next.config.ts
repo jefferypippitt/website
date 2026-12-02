@@ -5,7 +5,7 @@ const nextConfig: NextConfig = {
   pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
   allowedDevOrigins: process.env.DEV_ORIGINS?.split(",") ?? [],
   experimental: {
-    agentUpgrade: "security",
+    agentUpgrade: "latest",
   },
 }
 
